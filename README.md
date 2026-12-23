@@ -1,0 +1,1 @@
+# slotly-bot
