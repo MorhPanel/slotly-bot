@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+*.db*
+*.sqlite*
+*.log*
+logs/
+data/*
+!data/.gitkeep
+*.csv
+.pytest_cache/
+.ruff_cache/
+.idea/
+.vscode/

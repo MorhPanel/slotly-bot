@@ -1,0 +1,6 @@
+*
+!bot/
+!bot/**
+!requirements.txt
+**/__pycache__/
+**/*.pyc

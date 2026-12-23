@@ -1,0 +1,12 @@
+services:
+  slotly:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - data:/app/data
+      - logs:/app/logs
+    stop_grace_period: 30s
+volumes:
+  data:
+  logs:
